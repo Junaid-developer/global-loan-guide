@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #102D35;
+  --color-navy-deep: #0B1F25;
+  --color-navy-soft: #1C424D;
+  --color-cream: #F7F6F1;
+  --color-cream-dark: #ECEAE0;
+  --color-cream-border: #DFDCD0;
+  --color-teal: #2D8C83;
+  --color-teal-dark: #236F68;
+  --color-teal-light: #E8F3F2;
+  --color-gold: #D6AC62;
+  --color-gold-dark: #B58B42;
+  --color-gold-light: #FAF4E6;
+  --color-ink-muted: #4C6268;
+  --color-ink-subtle: #667A80;
+
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-navy);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-teal);
+  }
+
+  input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft ambient architectural lighting background */
+.ambient-canvas {
+  background-color: #F7F6F1;
+  background-image:
+    radial-gradient(ellipse 68% 48% at 18% 8%, rgba(45, 140, 131, 0.085), transparent 62%),
+    radial-gradient(ellipse 56% 44% at 88% 12%, rgba(214, 172, 98, 0.11), transparent 60%),
+    radial-gradient(ellipse 60% 42% at 52% 96%, rgba(16, 45, 53, 0.045), transparent 65%);
+}
+
+/* Tasteful luxury fintech surfaces & glassmorphism */
+.card-surface {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.96) 0%, rgba(251, 250, 246, 0.9) 100%);
+  border: 1px solid rgba(223, 220, 208, 0.92);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.95) inset,
+    0 6px 20px -10px rgba(16, 45, 53, 0.09),
+    0 1px 3px rgba(16, 45, 53, 0.04);
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 240ms cubic-bezier(0.16, 1, 0.3, 1), border-color 220ms ease;
+}
+
+.card-elevated {
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.88) 0%, rgba(252, 251, 247, 0.82) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  outline: 1px solid rgba(210, 206, 192, 0.65);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.95) inset,
+    0 24px 48px -24px rgba(16, 45, 53, 0.16),
+    0 6px 16px -8px rgba(16, 45, 53, 0.08);
+}
+
+.glass-panel {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.82) 0%, rgba(248, 247, 242, 0.72) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(218, 214, 200, 0.85);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.92) inset,
+    0 18px 40px -22px rgba(16, 45, 53, 0.14),
+    0 2px 6px rgba(16, 45, 53, 0.04);
+}
+
+.glass-float-light {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.9) 0%, rgba(247, 246, 241, 0.78) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.98) inset,
+    0 22px 44px -16px rgba(11, 31, 37, 0.34),
+    0 6px 16px -6px rgba(11, 31, 37, 0.16);
+}
+
+.glass-float-dark {
+  background: linear-gradient(145deg, rgba(22, 57, 67, 0.88) 0%, rgba(11, 31, 37, 0.92) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(214, 172, 98, 0.32);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.12) inset,
+    0 24px 48px -18px rgba(5, 16, 20, 0.55);
+}
+
+.glass-navy {
+  background:
+    radial-gradient(ellipse 90% 80% at 96% 8%, rgba(214, 172, 98, 0.18), transparent 55%),
+    radial-gradient(ellipse 70% 75% at 0% 100%, rgba(45, 140, 131, 0.24), transparent 60%),
+    linear-gradient(145deg, #163B45 0%, #102D35 55%, #0B1F25 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.14) inset,
+    0 20px 38px -18px rgba(11, 31, 37, 0.48),
+    0 4px 12px -4px rgba(11, 31, 37, 0.22);
+}
+
+.glass-teal {
+  background:
+    radial-gradient(ellipse 80% 70% at 100% 0%, rgba(255, 255, 255, 0.65), transparent 55%),
+    linear-gradient(145deg, rgba(232, 243, 242, 0.94) 0%, rgba(218, 237, 234, 0.85) 100%);
+  border: 1px solid rgba(45, 140, 131, 0.26);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.85) inset,
+    0 14px 28px -18px rgba(35, 111, 104, 0.3);
+}
+
+.metric-tile-3d {
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.94) 0%, rgba(247, 246, 241, 0.88) 100%);
+  border: 1px solid rgba(223, 220, 208, 0.92);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.96) inset,
+    0 8px 18px -12px rgba(16, 45, 53, 0.12),
+    0 1px 2px rgba(16, 45, 53, 0.04);
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease;
+}
+
+.metric-tile-3d:hover {
+  transform: translateY(-2px);
+  border-color: rgba(45, 140, 131, 0.38);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.98) inset,
+    0 14px 26px -14px rgba(16, 45, 53, 0.16),
+    0 2px 6px rgba(16, 45, 53, 0.06);
+}
+
+/* Lightweight CSS 3D helpers */
+.perspective-stage {
+  perspective: 1100px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.hover-lift-3d {
+  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 280ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.hover-lift-3d:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.95) inset,
+    0 20px 38px -18px rgba(16, 45, 53, 0.16),
+    0 4px 10px -4px rgba(16, 45, 53, 0.07);
+}
+
+/* 3D extruded chart surfaces */
+.bar-3d-track {
+  background: linear-gradient(180deg, #E2DFD3 0%, #ECEAE0 55%, #F2F0E8 100%);
+  box-shadow: 0 1px 3px rgba(16, 45, 53, 0.12) inset;
+}
+
+.bar-3d-navy {
+  background: linear-gradient(180deg, #214B57 0%, #102D35 55%, #0A1E24 100%);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.22) inset, 0 -1px 0 rgba(0, 0, 0, 0.25) inset;
+}
+
+.bar-3d-teal {
+  background: linear-gradient(180deg, #43A79E 0%, #2D8C83 55%, #1E665F 100%);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.28) inset, 0 -1px 0 rgba(0, 0, 0, 0.2) inset;
+}
+
+.bar-3d-gold {
+  background: linear-gradient(180deg, #E5C480 0%, #D6AC62 55%, #AC823B 100%);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.36) inset, 0 -1px 0 rgba(0, 0, 0, 0.18) inset;
+}
+
+/* Gentle compositor-only ambient float animations */
+@keyframes float-slow {
+  0%, 100% {
+    transform: translate3d(0, 0, 28px);
+  }
+  50% {
+    transform: translate3d(0, -7px, 28px);
+  }
+}
+
+@keyframes float-delayed {
+  0%, 100% {
+    transform: translate3d(0, 0, 36px);
+  }
+  50% {
+    transform: translate3d(0, -6px, 36px);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 6.5s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float-delayed 7.5s ease-in-out 1.4s infinite;
+}
+
+.editorial-rule {
+  height: 1px;
+  background-color: #DFDCD0;
+}
+
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(90deg, #D6AC62 0%, rgba(214, 172, 98, 0.25) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .animate-float-slow,
+  .animate-float-delayed {
+    animation: none !important;
+    transform: none !important;
+  }
+  .hover-lift-3d:hover,
+  .metric-tile-3d:hover {
+    transform: none !important;
+  }
+}

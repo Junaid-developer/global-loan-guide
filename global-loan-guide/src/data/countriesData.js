@@ -1,0 +1,112 @@
+/**
+ * Country borrowing overviews for major English-speaking markets.
+ * IMPORTANT: High-level educational summaries only — always verify current local
+ * regulations and official statutory disclosure guidance before relying on them.
+ */
+export const COUNTRY_GUIDES = [
+  {
+    code: 'US',
+    name: 'United States',
+    currency: 'USD ($)',
+    currencyCode: 'USD',
+    disclosureMetric: 'APR (Truth in Lending Act / Reg Z)',
+    regulator: 'Consumer Financial Protection Bureau (CFPB)',
+    regulatorUrl: 'https://www.consumerfinance.gov/',
+    mortgageStructure: '15-year and 30-year fixed-rate mortgages are standard alongside adjustable-rate mortgages (ARMs).',
+    keyNotes: [
+      'Lenders must issue standardized Loan Estimates and Closing Disclosures for most residential mortgages.',
+      'Credit card and installment quotes commonly state APR; mortgage APR includes select upfront lender fees and points.',
+      'Private mortgage insurance (PMI) often applies when down payment is below 20% on conventional loans.',
+    ],
+  },
+  {
+    code: 'GB',
+    name: 'United Kingdom',
+    currency: 'GBP (£)',
+    currencyCode: 'GBP',
+    disclosureMetric: 'Representative APR / APRC',
+    regulator: 'Financial Conduct Authority (FCA)',
+    regulatorUrl: 'https://www.fca.org.uk/',
+    mortgageStructure: '2-, 3-, or 5-year fixed introductory periods are common before resetting to a standard variable rate.',
+    keyNotes: [
+      'Advertised "Representative APR" must apply to at least 51% of accepted applicants—individual quotes may differ.',
+      'Fixed-rate mortgages typically enforce Early Repayment Charges (ERCs) during the fixed window, often with a 10% annual allowance.',
+      'Check regulated consumer credit disclosures (Standard European Consumer Credit Information format or FCA rules).',
+    ],
+  },
+  {
+    code: 'CA',
+    name: 'Canada',
+    currency: 'CAD (C$)',
+    currencyCode: 'CAD',
+    disclosureMetric: 'APR (Cost of Borrowing Regulations)',
+    regulator: 'Financial Consumer Agency of Canada (FCAC)',
+    regulatorUrl: 'https://www.canada.ca/en/financial-consumer-agency.html',
+    mortgageStructure: 'Amortization commonly spans 25–30 years, paired with shorter renewable 1- to 5-year terms.',
+    keyNotes: [
+      'Historically, fixed-rate Canadian mortgages compound semi-annually by law rather than monthly—verify lender compounding conventions.',
+      'Mortgage default insurance is generally required when down payment is under 20% of purchase price.',
+      'Borrowers face federal mortgage qualifying stress tests at benchmark or contract-plus-buffer rates.',
+    ],
+  },
+  {
+    code: 'AU',
+    name: 'Australia',
+    currency: 'AUD (A$)',
+    currencyCode: 'AUD',
+    disclosureMetric: 'Comparison Rate (National Credit Code)',
+    regulator: 'Australian Securities & Investments Commission (ASIC)',
+    regulatorUrl: 'https://moneysmart.gov.au/',
+    mortgageStructure: 'Predominantly variable-rate loans with optional offset accounts, or split fixed/variable terms.',
+    keyNotes: [
+      'Advertised Comparison Rates are calculated on standardized benchmark assumptions (e.g., A$150,000 over 25 years for home loans).',
+      'Lenders Mortgage Insurance (LMI) commonly applies when borrowing above 80% Loan-to-Value Ratio (LVR).',
+      'Verify fees outside standard comparison calculations, such as stamp duty and legal transfer costs.',
+    ],
+  },
+  {
+    code: 'NZ',
+    name: 'New Zealand',
+    currency: 'NZD (NZ$)',
+    currencyCode: 'NZD',
+    disclosureMetric: 'Annual Interest Rate & Total Cost of Credit',
+    regulator: 'Commerce Commission & Financial Markets Authority (FMA)',
+    regulatorUrl: 'https://comcom.govt.nz/',
+    mortgageStructure: 'Floating or short-term fixed tranches (6 months to 5 years) amortized over up to 30 years.',
+    keyNotes: [
+      'Under the Credit Contracts and Consumer Finance Act (CCCFA), lenders must verify affordability and provide clear fee disclosures.',
+      'Breaking a fixed home loan rate early may trigger Early Repayment Adjustment fees linked to wholesale rate shifts.',
+      'Check Reserve Bank of New Zealand LVR guidance when planning low-deposit purchases.',
+    ],
+  },
+  {
+    code: 'SG',
+    name: 'Singapore',
+    currency: 'SGD (S$)',
+    currencyCode: 'SGD',
+    disclosureMetric: 'Effective Interest Rate (EIR)',
+    regulator: 'Monetary Authority of Singapore (MAS)',
+    regulatorUrl: 'https://www.mas.gov.sg/',
+    mortgageStructure: 'Floating packages tied to SORA benchmarks or short 2- to 5-year fixed packages.',
+    keyNotes: [
+      'Personal loans frequently advertise "flat interest rates" alongside the much higher Effective Interest Rate (EIR)—always compare EIR.',
+      'Property financing is governed by Total Debt Servicing Ratio (TDSR) and Loan-to-Value limits set by MAS.',
+      'Confirm lock-in period clauses and clawback rules for legal or valuation subsidies.',
+    ],
+  },
+  {
+    code: 'IE',
+    name: 'Ireland',
+    currency: 'EUR (€)',
+    currencyCode: 'EUR',
+    disclosureMetric: 'APR / APRC (Consumer Credit Regulations)',
+    regulator: 'Central Bank of Ireland',
+    regulatorUrl: 'https://www.centralbank.ie/',
+    mortgageStructure: 'Fixed introductory periods (1 to 10 years) and variable or tracker mortgages up to 35 years.',
+    keyNotes: [
+      'Central Bank macroprudential mortgage rules apply loan-to-income and loan-to-value caps based on buyer category.',
+      'European Standardised Information Sheet (ESIS) documents summarize personalized mortgage costs prior to binding offers.',
+      'Check breakage fees when switching or overpaying beyond permitted limits on fixed-rate mortgages.',
+    ],
+  },
+];
