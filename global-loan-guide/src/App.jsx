@@ -20,9 +20,9 @@ function readInitialTab() {
   return VALID_TABS.includes(param) ? param : 'monthly';
 }
 
-export default function App() {
+export default function App({ initialPath } = {}) {
   const [pathname, setPathname] = useState(() =>
-    typeof window !== 'undefined' ? window.location.pathname : '/'
+    initialPath || (typeof window !== 'undefined' ? window.location.pathname : '/')
   );
   const [currency, setCurrency] = useState('USD');
   const [calculatorTab, setCalculatorTab] = useState(readInitialTab);
@@ -58,7 +58,7 @@ export default function App() {
         setCalculatorTab(tabParam);
       }
     }
-    if (scrollTop) {
+    if (scrollTop && typeof window !== 'undefined') {
       window.scrollTo({ top: 0, behavior: 'instant' });
     }
   }, []);
@@ -87,74 +87,28 @@ export default function App() {
     pageContent = <GuidesPage initialGuideId={guideMatch[1]} onNavigate={navigate} onOpenCalculator={openCalculator} />;
   } else switch (cleanPath) {
     case '/compare-loans':
-      pageContent = (
-        <CompareLoansPage
-          currency={currency}
-          onCurrencyChange={setCurrency}
-          onNavigate={navigate}
-        />
-      );
+      pageContent = <CompareLoansPage currency={currency} onCurrencyChange={setCurrency} onNavigate={navigate} />;
       break;
     case '/calculators':
-      pageContent = (
-        <CalculatorsPage
-          activeTab={calculatorTab}
-          onTabChange={handleCalculatorTabChange}
-          currency={currency}
-          onCurrencyChange={setCurrency}
-          onNavigate={navigate}
-        />
-      );
+      pageContent = <CalculatorsPage activeTab={calculatorTab} onTabChange={handleCalculatorTabChange} currency={currency} onCurrencyChange={setCurrency} onNavigate={navigate} />;
       break;
     case '/personal-loans':
-      pageContent = (
-        <LoanCategoryPage
-          categoryId="personal"
-          onNavigate={navigate}
-          onOpenCalculator={openCalculator}
-        />
-      );
+      pageContent = <LoanCategoryPage categoryId="personal" onNavigate={navigate} onOpenCalculator={openCalculator} />;
       break;
     case '/business-loans':
-      pageContent = (
-        <LoanCategoryPage
-          categoryId="business"
-          onNavigate={navigate}
-          onOpenCalculator={openCalculator}
-        />
-      );
+      pageContent = <LoanCategoryPage categoryId="business" onNavigate={navigate} onOpenCalculator={openCalculator} />;
       break;
     case '/mortgage-loans':
-      pageContent = (
-        <LoanCategoryPage
-          categoryId="mortgage"
-          onNavigate={navigate}
-          onOpenCalculator={openCalculator}
-        />
-      );
+      pageContent = <LoanCategoryPage categoryId="mortgage" onNavigate={navigate} onOpenCalculator={openCalculator} />;
       break;
     case '/student-loans':
-      pageContent = (
-        <LoanCategoryPage
-          categoryId="student"
-          onNavigate={navigate}
-          onOpenCalculator={openCalculator}
-        />
-      );
+      pageContent = <LoanCategoryPage categoryId="student" onNavigate={navigate} onOpenCalculator={openCalculator} />;
       break;
     case '/guides':
-      pageContent = (
-        <GuidesPage onNavigate={navigate} onOpenCalculator={openCalculator} />
-      );
+      pageContent = <GuidesPage onNavigate={navigate} onOpenCalculator={openCalculator} />;
       break;
     case '/country-guides':
-      pageContent = (
-        <CountryGuidesPage
-          onCurrencyChange={setCurrency}
-          onOpenCalculator={openCalculator}
-          onNavigate={navigate}
-        />
-      );
+      pageContent = <CountryGuidesPage onCurrencyChange={setCurrency} onOpenCalculator={openCalculator} onNavigate={navigate} />;
       break;
     case '/about-us':
       pageContent = <AboutPage onNavigate={navigate} />;
@@ -173,29 +127,17 @@ export default function App() {
       break;
     case '/':
     default:
-      pageContent = (
-        <HomePage
-          currency={currency}
-          onCurrencyChange={setCurrency}
-          onNavigate={navigate}
-          onOpenCalculator={openCalculator}
-        />
-      );
+      pageContent = <HomePage currency={currency} onCurrencyChange={setCurrency} onNavigate={navigate} onOpenCalculator={openCalculator} />;
       break;
   }
 
   return (
     <div className="min-h-screen flex flex-col ambient-canvas text-[#143660]">
-      <a
-        href="#main-content"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-[#143660] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#DFE6EC]"
-      >
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-[#143660] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#DFE6EC]">
         Skip to main content
       </a>
       <SiteHeader currentPath={cleanPath} onNavigate={navigate} />
-      <main id="main-content" className="flex-1">
-        {pageContent}
-      </main>
+      <main id="main-content" className="flex-1">{pageContent}</main>
       <SiteFooter onNavigate={navigate} />
     </div>
   );
