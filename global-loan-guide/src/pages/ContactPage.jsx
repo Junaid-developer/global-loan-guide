@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { CheckCircle2, ShieldCheck } from 'lucide-react';
 import { DisclaimerBanner } from '../components/DisclaimerBanner';
 
-const CONTACT_ENDPOINT = 'https://formsubmit.co/ajax/rjunaid297@gmail.com';
+const CONTACT_ENDPOINT = 'https://formsubmit.co/ajax/junaidrana630@gmail.com';
 
 export function ContactPage({ onNavigate }) {
   const [form, setForm] = useState({ name: '', email: '', topic: 'Calculator feedback', message: '' });
