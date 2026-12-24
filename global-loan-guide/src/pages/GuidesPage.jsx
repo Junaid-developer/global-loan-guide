@@ -120,6 +120,22 @@ export function GuidesPage({ onNavigate, onOpenCalculator }) {
             ))}
           </div>
 
+          {activeGuide.sources?.length > 0 && (
+            <section className="pt-5 border-t border-[#EAE8E0] space-y-3" aria-labelledby="guide-sources-heading">
+              <h3 id="guide-sources-heading" className="text-sm font-semibold text-[#002345]">Official sources and further reading</h3>
+              <ul className="space-y-2 text-sm">
+                {activeGuide.sources.map((source) => (
+                  <li key={source.url}>
+                    <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-[#143660] underline underline-offset-4 hover:text-[#FF8300]">
+                      {source.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-xs leading-relaxed text-[#526477]">Sources are provided for general education. Rules, fees and lender practices vary by jurisdiction and product; check the current terms and official guidance that apply to your situation.</p>
+            </section>
+          )}
+
           <div className="pt-5 border-t border-[#EAE8E0] flex flex-wrap items-center justify-between gap-4">
             <button
               type="button"
