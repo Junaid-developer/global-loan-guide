@@ -93,6 +93,20 @@ export function LoanCategoryPage({ categoryId, onNavigate, onOpenCalculator }) {
             </section>
           ))}
 
+          {category.sources?.length > 0 && (
+            <section className="rounded-xl border border-[#DFE6EC] bg-white p-6 space-y-3" aria-labelledby="category-sources-heading">
+              <h2 id="category-sources-heading" className="text-base font-semibold text-[#002345]">Official resources and further reading</h2>
+              <ul className="space-y-2 text-sm">
+                {category.sources.map((source) => (
+                  <li key={source.url}>
+                    <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-[#143660] underline underline-offset-4 hover:text-[#FF8300]">{source.label}</a>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-xs leading-relaxed text-[#526477]">These links are jurisdiction-specific examples, not a complete statement of global law. Rules and eligibility vary; check the regulator and lender terms for your country.</p>
+            </section>
+          )}
+
           <section className="rounded-lg border border-[#E5D3A8] bg-[#FAF4E6] p-6 space-y-3">
             <h2 className="font-serif-display text-xl font-semibold text-[#102D35]">
               Key risks &amp; watch-outs
