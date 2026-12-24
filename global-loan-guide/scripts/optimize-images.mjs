@@ -7,7 +7,7 @@ const outputDir = path.resolve('public/images');
 
 await fs.mkdir(outputDir, { recursive: true });
 
-const files = (await fs.readdir(sourceDir)).filter((file) => /\\.(jpe?g|png)$/i.test(file));
+const files = (await fs.readdir(sourceDir)).filter((file) => /\.(jpe?g|png)$/i.test(file));
 let originalBytes = 0;
 let optimizedBytes = 0;
 
