@@ -131,3 +131,27 @@ test('estimateEffectiveApr converges cleanly when fees are zero or positive', ()
   const aprWithFees = estimateEffectiveApr(50000, 1500, m, 60);
   assert.ok(aprWithFees > 9.0 && aprWithFees < 10.5);
 });
+
+
+test('parseStrictNumber handles decimal commas and grouped thousands safely', async () => {
+  const { parseStrictNumber } = await import('./loanMath.js');
+  assert.equal(parseStrictNumber('7,5'), 7.5);
+  assert.equal(parseStrictNumber('12,75'), 12.75);
+  assert.equal(parseStrictNumber('1,234'), 1234);
+  assert.equal(parseStrictNumber('1,234.56'), 1234.56);
+  assert.equal(parseStrictNumber('1.234,56'), 1234.56);
+  assert.ok(Number.isNaN(parseStrictNumber('1,2,3')));
+});
+
+test('quarter-year loan terms produce three monthly instalments, not zero', () => {
+  const result = calculateMonthlyLoan({ principal: '1200', annualRate: '0', termYears: '0.25' });
+  assert.equal(result.valid, true);
+  assert.equal(result.result.totalMonths, 3);
+  assert.equal(result.result.schedule.length, 3);
+});
+
+test('rejects terms shorter than a supported quarter year', () => {
+  const result = calculateMonthlyLoan({ principal: '1200', annualRate: '5', termYears: '0.1' });
+  assert.equal(result.valid, false);
+  assert.ok(result.errors.termYears);
+});
