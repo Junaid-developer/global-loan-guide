@@ -1,5 +1,6 @@
-import { createRoot } from 'react-dom/client';
+import { hydrateRoot } from 'react-dom/client';
 import App from './App.jsx';
 import './index.css';
 
-createRoot(document.getElementById('root')).render(<App />);
+const rootElement = document.getElementById('root');
+hydrateRoot(rootElement, <App initialPath={window.location.pathname} />);
