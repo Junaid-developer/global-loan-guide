@@ -7,9 +7,9 @@ export const ROUTES = {
   home: {
     path: '/',
     label: 'Home',
-    title: 'Global Loan Guide – Smart Loan Calculators & Financial Education',
+    title: 'Loan Payment Calculator & Loan Comparison Tool | Global Loan Guide',
     description:
-      'Compare hypothetical loan offers, calculate monthly payments, review amortization schedules, and explore neutral borrowing guides for English-speaking markets worldwide.',
+      'Use free loan payment calculators to estimate monthly repayments, view amortization, compare loan offers, and explore mortgage and affordability tools.',
   },
   compare: {
     path: '/compare-loans',
