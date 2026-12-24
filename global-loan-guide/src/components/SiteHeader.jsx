@@ -52,7 +52,6 @@ export function SiteHeader({ currentPath, onNavigate }) {
   return (
     <header className="sticky top-0 z-40 border-b border-[#DFDCD0]/85 bg-[#F7F6F1]/82 backdrop-blur-md shadow-[0_4px_20px_-14px_rgba(16,45,53,0.18)]">
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
-        {/* Zone 1: Single-line Brand Wordmark */}
         <a
           href="/"
           onClick={(e) => {
@@ -67,7 +66,6 @@ export function SiteHeader({ currentPath, onNavigate }) {
           </span>
         </a>
 
-        {/* Zone 2: 5 Concise Single-Line Nav Links */}
         <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-7">
           <a
             href="/calculators"
@@ -122,41 +120,11 @@ export function SiteHeader({ currentPath, onNavigate }) {
             )}
           </div>
 
-          <a
-            href="/guides"
-            onClick={(e) => {
-              e.preventDefault();
-              go('/guides');
-            }}
-            className={linkClass(currentPath === '/guides')}
-          >
-            Guides
-          </a>
-
-          <a
-            href="/country-guides"
-            onClick={(e) => {
-              e.preventDefault();
-              go('/country-guides');
-            }}
-            className={linkClass(currentPath === '/country-guides')}
-          >
-            Countries
-          </a>
-
-          <a
-            href="/about-us"
-            onClick={(e) => {
-              e.preventDefault();
-              go('/about-us');
-            }}
-            className={linkClass(currentPath === '/about-us')}
-          >
-            About
-          </a>
+          <a href="/guides" onClick={(e) => { e.preventDefault(); go('/guides'); }} className={linkClass(currentPath === '/guides')}>Guides</a>
+          <a href="/country-guides" onClick={(e) => { e.preventDefault(); go('/country-guides'); }} className={linkClass(currentPath === '/country-guides')}>Countries</a>
+          <a href="/about-us" onClick={(e) => { e.preventDefault(); go('/about-us'); }} className={linkClass(currentPath === '/about-us')}>About</a>
         </nav>
 
-        {/* Zone 3: 1 Primary Action + Mobile Menu Toggle */}
         <div className="flex items-center gap-3 shrink-0">
           <a
             href="/compare-loans"
@@ -181,25 +149,16 @@ export function SiteHeader({ currentPath, onNavigate }) {
         </div>
       </div>
 
-      {/* Mobile Navigation Drawer */}
       {mobileOpen && (
-        <nav
-          aria-label="Mobile navigation"
-          className="lg:hidden border-t border-[#DFDCD0] bg-[#FAF9F5] max-h-[80vh] overflow-y-auto"
-        >
+        <nav aria-label="Mobile navigation" className="lg:hidden border-t border-[#DFDCD0] bg-[#FAF9F5] max-h-[80vh] overflow-y-auto">
           <div className="px-4 py-4 space-y-5">
-            <div>
-              <a
-                href="/compare-loans"
-                onClick={(e) => {
-                  e.preventDefault();
-                  go('/compare-loans');
-                }}
-                className="flex items-center justify-center w-full rounded-md bg-[#102D35] px-4 py-3 text-sm font-semibold text-[#F7F6F1]"
-              >
-                Compare Loan Offers
-              </a>
-            </div>
+            <a
+              href="/compare-loans"
+              onClick={(e) => { e.preventDefault(); go('/compare-loans'); }}
+              className="flex items-center justify-center w-full rounded-md bg-[#102D35] px-4 py-3 text-sm font-semibold text-[#F7F6F1]"
+            >
+              Compare Loan Offers
+            </a>
 
             <div className="space-y-1">
               {[
@@ -211,10 +170,7 @@ export function SiteHeader({ currentPath, onNavigate }) {
                 <a
                   key={item.path}
                   href={item.path}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    go(item.path);
-                  }}
+                  onClick={(e) => { e.preventDefault(); go(item.path); }}
                   className={`block rounded-md px-3 py-2.5 text-sm font-medium ${
                     currentPath === item.path ? 'bg-[#E8F3F2] text-[#102D35]' : 'text-[#3D5258] hover:bg-[#ECEAE0]'
                   }`}
@@ -231,10 +187,7 @@ export function SiteHeader({ currentPath, onNavigate }) {
                   <a
                     key={item.path}
                     href={item.path}
-                    onClick={(e) => {
-                      e.preventDefault();
-                      go(item.path);
-                    }}
+                    onClick={(e) => { e.preventDefault(); go(item.path); }}
                     className={`block rounded-md px-3 py-2 text-sm ${
                       currentPath === item.path ? 'bg-[#E8F3F2] font-semibold text-[#102D35]' : 'text-[#3D5258] hover:bg-[#ECEAE0]'
                     }`}
@@ -248,7 +201,6 @@ export function SiteHeader({ currentPath, onNavigate }) {
             <div className="pt-3 border-t border-[#DFDCD0] grid grid-cols-2 gap-1">
               {[
                 { path: '/about-us', label: 'About Us' },
-                { path: '/contact-us', label: 'Contact Us' },
                 { path: '/editorial-policy', label: 'Editorial Policy' },
                 { path: '/privacy-policy', label: 'Privacy Policy' },
                 { path: '/disclaimer', label: 'Disclaimer' },
@@ -257,10 +209,7 @@ export function SiteHeader({ currentPath, onNavigate }) {
                 <a
                   key={item.path}
                   href={item.path}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    go(item.path);
-                  }}
+                  onClick={(e) => { e.preventDefault(); go(item.path); }}
                   className="rounded-md px-3 py-2 text-xs text-[#4C6268] hover:bg-[#ECEAE0]"
                 >
                   {item.label}
