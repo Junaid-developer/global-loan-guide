@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  --color-navy: #102D35;
-  --color-navy-deep: #0B1F25;
-  --color-navy-soft: #1C424D;
-  --color-cream: #F7F6F1;
-  --color-cream-dark: #ECEAE0;
-  --color-cream-border: #DFDCD0;
-  --color-teal: #2D8C83;
-  --color-teal-dark: #236F68;
-  --color-teal-light: #E8F3F2;
-  --color-gold: #D6AC62;
-  --color-gold-dark: #B58B42;
-  --color-gold-light: #FAF4E6;
-  --color-ink-muted: #4C6268;
-  --color-ink-subtle: #667A80;
+  --color-navy: #143660;
+  --color-navy-deep: #002345;
+  --color-navy-soft: #1E4A70;
+  --color-cream: #DFE6EC;
+  --color-cream-dark: #DFE6EC;
+  --color-cream-border: #C7D2DC;
+  --color-teal: #143660;
+  --color-teal-dark: #002345;
+  --color-teal-light: #DFE6EC;
+  --color-gold: #FF8300;
+  --color-gold-dark: #D96E00;
+  --color-gold-light: #FFF3E5;
+  --color-ink-muted: #40566B;
+  --color-ink-subtle: #60758A;
 
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -56,7 +56,7 @@
 
 /* Soft ambient architectural lighting background */
 .ambient-canvas {
-  background-color: #F7F6F1;
+  background-color: #DFE6EC;
   background-image:
     radial-gradient(ellipse 68% 48% at 18% 8%, rgba(45, 140, 131, 0.085), transparent 62%),
     radial-gradient(ellipse 56% 44% at 88% 12%, rgba(214, 172, 98, 0.11), transparent 60%),
@@ -122,7 +122,7 @@
   background:
     radial-gradient(ellipse 90% 80% at 96% 8%, rgba(214, 172, 98, 0.18), transparent 55%),
     radial-gradient(ellipse 70% 75% at 0% 100%, rgba(45, 140, 131, 0.24), transparent 60%),
-    linear-gradient(145deg, #163B45 0%, #102D35 55%, #0B1F25 100%);
+    linear-gradient(145deg, #163B45 0%, #143660 55%, #002345 100%);
   border: 1px solid rgba(255, 255, 255, 0.08);
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.14) inset,
@@ -183,22 +183,22 @@
 
 /* 3D extruded chart surfaces */
 .bar-3d-track {
-  background: linear-gradient(180deg, #E2DFD3 0%, #ECEAE0 55%, #F2F0E8 100%);
+  background: linear-gradient(180deg, #E2DFD3 0%, #DFE6EC 55%, #F2F0E8 100%);
   box-shadow: 0 1px 3px rgba(16, 45, 53, 0.12) inset;
 }
 
 .bar-3d-navy {
-  background: linear-gradient(180deg, #214B57 0%, #102D35 55%, #0A1E24 100%);
+  background: linear-gradient(180deg, #214B57 0%, #143660 55%, #0A1E24 100%);
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.22) inset, 0 -1px 0 rgba(0, 0, 0, 0.25) inset;
 }
 
 .bar-3d-teal {
-  background: linear-gradient(180deg, #43A79E 0%, #2D8C83 55%, #1E665F 100%);
+  background: linear-gradient(180deg, #43A79E 0%, #143660 55%, #1E665F 100%);
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.28) inset, 0 -1px 0 rgba(0, 0, 0, 0.2) inset;
 }
 
 .bar-3d-gold {
-  background: linear-gradient(180deg, #E5C480 0%, #D6AC62 55%, #AC823B 100%);
+  background: linear-gradient(180deg, #E5C480 0%, #FF8300 55%, #AC823B 100%);
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.36) inset, 0 -1px 0 rgba(0, 0, 0, 0.18) inset;
 }
 
@@ -231,12 +231,12 @@
 
 .editorial-rule {
   height: 1px;
-  background-color: #DFDCD0;
+  background-color: #C7D2DC;
 }
 
 .gold-rule {
   height: 1px;
-  background: linear-gradient(90deg, #D6AC62 0%, rgba(214, 172, 98, 0.25) 100%);
+  background: linear-gradient(90deg, #FF8300 0%, rgba(214, 172, 98, 0.25) 100%);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -257,4 +257,21 @@
   .metric-tile-3d:hover {
     transform: none !important;
   }
+}
+
+
+/* Global Loan Guide brand palette: navy, cool grey and orange */
+@layer utilities {
+  [class*="bg-[#102D35]"], [class*="bg-[#0B1F25]"], [class*="bg-[#1C424D]"] { background-color: #143660 !important; }
+  [class*="text-[#102D35]"], [class*="text-[#0B1F25]"], [class*="text-[#1C424D]"] { color: #143660 !important; }
+  [class*="border-[#102D35]"], [class*="border-[#0B1F25]"], [class*="border-[#1C424D]"] { border-color: #143660 !important; }
+  [class*="bg-[#2D8C83]"], [class*="bg-[#236F68]"] { background-color: #143660 !important; }
+  [class*="text-[#2D8C83]"], [class*="text-[#236F68]"] { color: #143660 !important; }
+  [class*="border-[#2D8C83]"], [class*="border-[#236F68]"] { border-color: #143660 !important; }
+  [class*="bg-[#D6AC62]"], [class*="bg-[#B58B42]"] { background-color: #FF8300 !important; }
+  [class*="text-[#D6AC62]"], [class*="text-[#B58B42]"] { color: #FF8300 !important; }
+  [class*="border-[#D6AC62]"], [class*="border-[#B58B42]"] { border-color: #FF8300 !important; }
+  [class*="bg-[#F7F6F1]"], [class*="bg-[#ECEAE0]"] { background-color: #DFE6EC !important; }
+  [class*="text-[#F7F6F1]"] { color: #DFE6EC !important; }
+  [class*="bg-[#4C6268]"], [class*="text-[#4C6268]"] { color: #40566B !important; }
 }
