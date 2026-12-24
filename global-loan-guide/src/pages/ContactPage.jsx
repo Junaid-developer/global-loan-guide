@@ -15,7 +15,7 @@ export function ContactPage({ onNavigate }) {
     e.preventDefault();
     const nextErrors = {};
     if (!form.name.trim()) nextErrors.name = 'Please enter your name.';
-    if (!form.email.trim() || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(form.email.trim())) {
+    if (!form.email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
       nextErrors.email = 'Please enter a valid email address.';
     }
     if (!form.message.trim() || form.message.trim().length < 15) {
