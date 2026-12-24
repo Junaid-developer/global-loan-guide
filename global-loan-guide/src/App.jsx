@@ -82,7 +82,10 @@ export default function App() {
   const cleanPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
 
   let pageContent;
-  switch (cleanPath) {
+  const guideMatch = cleanPath.match(/^\/guides\/([a-z0-9-]+)$/);
+  if (guideMatch) {
+    pageContent = <GuidesPage initialGuideId={guideMatch[1]} onNavigate={navigate} onOpenCalculator={openCalculator} />;
+  } else switch (cleanPath) {
     case '/compare-loans':
       pageContent = (
         <CompareLoansPage
