@@ -10,7 +10,6 @@
   <url><loc>https://global-loan-guide.vercel.app/guides</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://global-loan-guide.vercel.app/country-guides</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://global-loan-guide.vercel.app/about-us</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://global-loan-guide.vercel.app/contact-us</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://global-loan-guide.vercel.app/editorial-policy</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://global-loan-guide.vercel.app/privacy-policy</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://global-loan-guide.vercel.app/disclaimer</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
