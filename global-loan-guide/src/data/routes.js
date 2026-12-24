@@ -1,5 +1,5 @@
 /**
- * Canonical route registry and SEO metadata for all 15 Global Loan Guide pages.
+ * Canonical route registry and SEO metadata for all 14 Global Loan Guide pages.
  */
 export const ROUTES = {
   home: {
@@ -71,13 +71,6 @@ export const ROUTES = {
     title: 'About Us – Independent Mission & Standards',
     description:
       'Global Loan Guide is an independent educational resource built to help borrowers understand loan mathematics without lender bias or hidden lead collection.',
-  },
-  contact: {
-    path: '/contact-us',
-    label: 'Contact Us',
-    title: 'Contact Us – Editorial Feedback & Corrections',
-    description:
-      'Send feedback, flag outdated country references, or suggest a calculator improvement. We never request bank details, card numbers, IDs, or credit scores.',
   },
   editorial: {
     path: '/editorial-policy',
