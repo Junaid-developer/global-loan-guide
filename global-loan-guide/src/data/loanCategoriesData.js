@@ -1,9 +1,9 @@
-export const HERO_IMAGE = '/src/assets/images/hero_financial_architecture_1797919357284.jpg';
-export const HERO_3D_SCULPTURE = '/src/assets/images/hero_3d_fintech_sculpture_1797920726744.jpg';
-export const IMG_MORTGAGE = '/src/assets/images/guide_mortgage_home_1797919360030.jpg';
-export const IMG_BUSINESS = '/src/assets/images/guide_business_capital_1797919359986.jpg';
-export const IMG_EDUCATION = '/src/assets/images/guide_education_campus_1797919359296.jpg';
-export const IMG_MARKETS = '/src/assets/images/guide_global_markets_1797919358295.jpg';
+export const HERO_IMAGE = '/images/hero_financial_architecture_1797919357284.webp';
+export const HERO_3D_SCULPTURE = '/images/hero_3d_fintech_sculpture_1797920726744.webp';
+export const IMG_MORTGAGE = '/images/guide_mortgage_home_1797919360030.webp';
+export const IMG_BUSINESS = '/images/guide_business_capital_1797919359986.webp';
+export const IMG_EDUCATION = '/images/guide_education_campus_1797919359296.webp';
+export const IMG_MARKETS = '/images/guide_global_markets_1797919358295.webp';
 
 export const LOAN_CATEGORIES = [
   {
