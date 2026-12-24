@@ -2,16 +2,20 @@ import { useState } from 'react';
 import { CheckCircle2, ShieldCheck } from 'lucide-react';
 import { DisclaimerBanner } from '../components/DisclaimerBanner';
 
+const CONTACT_ENDPOINT = 'https://formsubmit.co/ajax/rjunaid297@gmail.com';
+
 export function ContactPage({ onNavigate }) {
   const [form, setForm] = useState({ name: '', email: '', topic: 'Calculator feedback', message: '' });
   const [errors, setErrors] = useState({});
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
     const nextErrors = {};
     if (!form.name.trim()) nextErrors.name = 'Please enter your name.';
-    if (!form.email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
+    if (!form.email.trim() || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(form.email.trim())) {
       nextErrors.email = 'Please enter a valid email address.';
     }
     if (!form.message.trim() || form.message.trim().length < 15) {
@@ -19,8 +23,43 @@ export function ContactPage({ onNavigate }) {
     }
 
     setErrors(nextErrors);
-    if (Object.keys(nextErrors).length === 0) {
+    setSubmitError('');
+    if (Object.keys(nextErrors).length > 0) return;
+
+    setSubmitting(true);
+    try {
+      const response = await fetch(CONTACT_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: form.name.trim(),
+          email: form.email.trim(),
+          topic: form.topic,
+          message: form.message.trim(),
+          _subject: 'New message — Global Loan Guide',
+          _replyto: form.email.trim(),
+          _template: 'table',
+          _honey: '',
+          _url: 'https://global-loan-guide.vercel.app/contact',
+        }),
+      });
+
+      const data = await response.json();
+      if (String(data.success) !== 'true') {
+        throw new Error(data.message || 'Your message could not be sent. Please try again.');
+      }
       setSubmitted(true);
+    } catch (error) {
+      setSubmitError(
+        error instanceof Error
+          ? error.message
+          : 'A network error occurred. Please check your connection and try again.'
+      );
+    } finally {
+      setSubmitting(false);
     }
   }
 
@@ -42,20 +81,21 @@ export function ContactPage({ onNavigate }) {
             <div className="py-6 space-y-4 text-center">
               <CheckCircle2 className="w-10 h-10 text-[#2D8C83] mx-auto" aria-hidden="true" />
               <h2 className="font-serif-display text-2xl font-semibold text-[#102D35]">
-                Message validated locally
+                Message sent successfully
               </h2>
               <p className="text-sm text-[#4C6268] max-w-md mx-auto leading-relaxed">
-                Because this edition of Global Loan Guide runs entirely in your browser without a backend server, your message has <strong>not</strong> been transmitted or stored remotely. Connect a static form endpoint before deploying publicly to receive submissions.
+                Thank you for contacting Global Loan Guide. Your message has been submitted. We appreciate your feedback.
               </p>
               <button
                 type="button"
                 onClick={() => {
                   setSubmitted(false);
+                  setSubmitError('');
                   setForm({ name: '', email: '', topic: 'Calculator feedback', message: '' });
                 }}
                 className="rounded-md bg-[#102D35] px-5 py-2.5 text-sm font-semibold text-[#F7F6F1] hover:bg-[#1C424D] cursor-pointer"
               >
-                Clear form
+                Send another message
               </button>
             </div>
           ) : (
@@ -67,6 +107,7 @@ export function ContactPage({ onNavigate }) {
                 <input
                   id="contact-name"
                   type="text"
+                  autoComplete="name"
                   value={form.name}
                   onChange={(e) => setForm((p) => ({ ...p, name: e.target.value }))}
                   className={`h-11 w-full rounded-md border px-3.5 text-sm text-[#102D35] focus:outline-none focus:ring-2 ${
@@ -85,6 +126,7 @@ export function ContactPage({ onNavigate }) {
                 <input
                   id="contact-email"
                   type="email"
+                  autoComplete="email"
                   value={form.email}
                   onChange={(e) => setForm((p) => ({ ...p, email: e.target.value }))}
                   className={`h-11 w-full rounded-md border px-3.5 text-sm text-[#102D35] focus:outline-none focus:ring-2 ${
@@ -132,11 +174,23 @@ export function ContactPage({ onNavigate }) {
                 {errors.message && <p role="alert" className="mt-1 text-xs text-[#9A3324]">{errors.message}</p>}
               </div>
 
+              {submitError && (
+                <p role="alert" className="rounded-md border border-[#E5B8A9] bg-[#FFF7F4] px-3.5 py-3 text-sm text-[#8B3023]">
+                  {submitError}
+                  {submitError.toLowerCase().includes('activation') && (
+                    <span className="block mt-2">
+                      Please open the FormSubmit activation email sent to the website owner, click its activation link, then return here and submit your message again.
+                    </span>
+                  )}
+                </p>
+              )}
+
               <button
                 type="submit"
-                className="inline-flex items-center justify-center rounded-md bg-[#102D35] px-6 py-2.5 text-sm font-semibold text-[#F7F6F1] hover:bg-[#1C424D] transition-colors cursor-pointer"
+                disabled={submitting}
+                className="inline-flex items-center justify-center rounded-md bg-[#102D35] px-6 py-2.5 text-sm font-semibold text-[#F7F6F1] hover:bg-[#1C424D] disabled:opacity-60 disabled:cursor-not-allowed transition-colors cursor-pointer"
               >
-                Validate message
+                {submitting ? 'Sending…' : 'Send message'}
               </button>
             </form>
           )}
@@ -153,7 +207,7 @@ export function ContactPage({ onNavigate }) {
             </p>
           </div>
           <div className="rounded-lg border border-[#DFDCD0] bg-[#FAF9F5] p-5 text-xs text-[#4C6268] leading-relaxed">
-            This demonstration runs completely client-side with zero backend dependencies. Messages validated here stay in your browser session only.
+            Messages are sent securely through our third-party form delivery provider. Please do not submit confidential financial or identity information.
           </div>
         </aside>
       </div>
