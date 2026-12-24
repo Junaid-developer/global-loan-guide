@@ -79,7 +79,7 @@ export default function App() {
     }
   }, []);
 
-  const cleanPath = pathname === '/' ? '/' : pathname.replace(/\\/+$/, '');
+  const cleanPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
 
   let pageContent;
   switch (cleanPath) {
