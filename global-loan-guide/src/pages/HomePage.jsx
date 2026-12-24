@@ -34,7 +34,7 @@ export function HomePage({ currency, onCurrencyChange, onNavigate, onOpenCalcula
               Independent Financial Education · Browser-Based Tools
             </p>
             <h1 className="font-serif-display text-[clamp(2.5rem,4.6vw,3.85rem)] font-semibold leading-[1.06] tracking-tight text-[#102D35]">
-              Make Smarter Loan Decisions
+              Loan Payment Calculator & Loan Comparison Tools
             </h1>
             <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#4C6268] max-w-xl">
               Understand true borrowing costs before speaking with any lender. Calculate monthly installments, inspect full amortization schedules, and compare hypothetical offers on equal principal and terms.
