@@ -292,12 +292,12 @@
 }
 
 @media (max-width: 1023px) {
-  header .max-w-\\[1200px\\] { gap: 1rem; }
+  header .max-w-\[1200px\] { gap: 1rem; }
   header nav[aria-label="Primary navigation"] { gap: 1rem; }
 }
 
 @media (max-width: 767px) {
-  main .max-w-\\[1200px\\] { padding-left: 1rem; padding-right: 1rem; }
+  main .max-w-\[1200px\] { padding-left: 1rem; padding-right: 1rem; }
   main .py-10 { padding-top: 2rem; padding-bottom: 2rem; }
   main .space-y-10 > :not([hidden]) ~ :not([hidden]) { margin-top: 2rem; }
   main h1 { font-size: clamp(1.9rem, 8vw, 2.65rem); line-height: 1.12; }
@@ -313,9 +313,9 @@
 }
 
 @media (max-width: 520px) {
-  header .max-w-\\[1200px\\] { height: 3.75rem; padding-left: .875rem; padding-right: .875rem; }
+  header .max-w-\[1200px\] { height: 3.75rem; padding-left: .875rem; padding-right: .875rem; }
   header .font-serif-display { font-size: 1rem; }
-  header .flex.items-center.gap-2\\.5 { gap: .5rem; }
+  header .flex.items-center.gap-2\.5 { gap: .5rem; }
   header button[aria-label="Open navigation menu"],
   header button[aria-label="Close navigation menu"] { width: 44px; height: 44px; flex: 0 0 44px; }
   main .p-5 { padding: 1rem; }
@@ -328,7 +328,7 @@
   main .text-5xl { font-size: clamp(2rem, 10vw, 2.65rem); }
   main .rounded-xl { border-radius: .875rem; }
   main .w-full { min-width: 0; }
-  main .flex.flex-col.sm\\:flex-row { align-items: stretch; }
+  main .flex.flex-col.sm\:flex-row { align-items: stretch; }
   main .inline-flex.rounded-md { max-width: 100%; }
   main .inline-flex.rounded-md button { white-space: nowrap; }
   main .grid.grid-cols-2 { grid-template-columns: minmax(0, 1fr); }
