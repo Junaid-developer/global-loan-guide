@@ -1,5 +1,7 @@
+import { EDUCATIONAL_GUIDES } from './guidesData';
+
 /**
- * Canonical route registry and SEO metadata for all 14 Global Loan Guide pages.
+ * Canonical route registry and SEO metadata for Global Loan Guide pages.
  */
 export const ROUTES = {
   home: {
@@ -106,5 +108,19 @@ export const ROUTE_LIST = Object.values(ROUTES);
 
 export function findRouteByPath(pathname) {
   const clean = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
-  return ROUTE_LIST.find((r) => r.path === clean) || ROUTES.home;
+  const exactRoute = ROUTE_LIST.find((r) => r.path === clean);
+  if (exactRoute) return exactRoute;
+  const guidePrefix = '/guides/';
+  if (clean.startsWith(guidePrefix)) {
+    const guide = EDUCATIONAL_GUIDES.find((item) => item.id === clean.slice(guidePrefix.length));
+    if (guide) {
+      return {
+        path: clean,
+        label: guide.title,
+        title: guide.title,
+        description: guide.summary,
+      };
+    }
+  }
+  return ROUTES.home;
 }
