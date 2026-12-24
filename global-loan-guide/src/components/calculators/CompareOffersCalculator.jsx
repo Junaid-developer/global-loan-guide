@@ -229,9 +229,9 @@ export function CompareOffersCalculator({ currency, onCurrencyChange }) {
               </h4>
               {res.breakevenMonths && res.breakevenMonths <= res.totalMonths && (
                 <p className="text-xs text-[#C2D1D5] pt-1">
-                  Fee breakeven point: approximately{' '}
+                  Cash-flow fee crossover: approximately{' '}
                   <strong className="text-[#F7F6F1]">{res.breakevenMonths} months</strong> ({formatMonthsAsYears(res.breakevenMonths)}).
-                  Paying off or refinancing before then reverses the advantage.
+                  This compares upfront fees plus monthly instalments only; it is not an early-settlement or remaining-balance calculation.
                 </p>
               )}
             </div>
