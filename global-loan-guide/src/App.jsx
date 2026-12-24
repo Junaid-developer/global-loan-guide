@@ -10,7 +10,6 @@ import { LoanCategoryPage } from './pages/LoanCategoryPage';
 import { GuidesPage } from './pages/GuidesPage';
 import { CountryGuidesPage } from './pages/CountryGuidesPage';
 import { AboutPage } from './pages/AboutPage';
-import { ContactPage } from './pages/ContactPage';
 import { PolicyPage } from './pages/PolicyPage';
 
 const VALID_TABS = ['monthly', 'repayment', 'compare', 'mortgage', 'affordability'];
@@ -80,7 +79,7 @@ export default function App() {
     }
   }, []);
 
-  const cleanPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
+  const cleanPath = pathname === '/' ? '/' : pathname.replace(/\\/+$/, '');
 
   let pageContent;
   switch (cleanPath) {
@@ -156,9 +155,6 @@ export default function App() {
       break;
     case '/about-us':
       pageContent = <AboutPage onNavigate={navigate} />;
-      break;
-    case '/contact-us':
-      pageContent = <ContactPage onNavigate={navigate} />;
       break;
     case '/editorial-policy':
       pageContent = <PolicyPage docKey="editorial" onNavigate={navigate} />;
