@@ -185,6 +185,8 @@ export function HomePage({ currency, onCurrencyChange, onNavigate, onOpenCalcula
                   <img
                     src={cat.image}
                     alt={cat.imageAlt}
+                    loading="lazy"
+                    decoding="async"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover transition-transform duration-500 hover:scale-[1.03]"
                   />
