@@ -19,6 +19,8 @@ export const EDUCATIONAL_GUIDES = [
       'Mathematically, the standard payment formula is M = P × [r(1 + r)^n] ÷ [(1 + r)^n − 1], where P is principal, r is the monthly interest rate as a decimal, and n is the total number of monthly payments. When r equals zero, M simplifies cleanly to P ÷ n.',
     ],
     relatedCalculator: 'repayment',
+    sources: [{ label: 'CFPB: Principal, interest and amortization', url: 'https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/' }, { label: 'CFPB: Check prepayment penalties in loan documents', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }],
+    sources: [{ label: 'CFPB: How mortgage payments reduce principal', url: 'https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/' }, { label: 'CFPB: How monthly mortgage payments are calculated', url: 'https://www.consumerfinance.gov/ask-cfpb/how-do-mortgage-lenders-calculate-monthly-payments-en-1965/' }],
   },
   {
     id: 'interest-rate-vs-apr',
@@ -39,6 +41,8 @@ export const EDUCATIONAL_GUIDES = [
       'Even standardized metrics carry assumptions. Most assume you retain the loan for its full scheduled maturity. If you plan to repay or refinance in 3 years, compare total cash outlay over 3 years—including upfront fees—and calculate the fee breakeven month inside our Compare Two Loan Offers calculator.',
     ],
     relatedCalculator: 'compare',
+    sources: [{ label: 'CFPB: Review and compare Loan Estimates', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }, { label: 'MoneyHelper: Personal loan terms and total cost', url: 'https://www.moneyhelper.org.uk/en/everyday-money/credit/personal-loans' }],
+    sources: [{ label: 'CFPB: APR and mortgage key terms', url: 'https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/' }, { label: 'MoneyHelper: Understanding borrowing costs and APR', url: 'https://www.moneyhelper.org.uk/en/everyday-money/credit/managing-credit-well' }],
   },
   {
     id: 'equal-terms-comparison',
@@ -54,8 +58,8 @@ export const EDUCATIONAL_GUIDES = [
       'Review monthly payment, total interest, upfront fees, and total repayment side by side.',
     ],
     paragraphs: [
-      'Suppose Offer A is 25,000 for 3 years at 7.5%, and Offer B is 25,000 for 5 years at 8.2%. Looking strictly at monthly payments, Offer B appears lighter by roughly 268 per month. Yet across the full schedule, Offer B accrues far more cumulative interest.',
-      'That is why Global Loan Guide’s Compare Two Loan Offers calculator strictly locks principal and term to shared inputs. Removing term distortion reveals immediately which pricing structure—rate plus upfront fees—truly costs less.',
+      'Suppose two lenders quote the same principal over the same repayment term, but one offers a lower interest rate with a larger upfront fee. Comparing only the monthly payment may make the lower-rate offer look cheaper, while ignoring the fee can reverse the result. Keep the amount borrowed, term, payment frequency, and fee treatment consistent before comparing total cost.',
+      'An equal-term comparison isolates the effect of pricing rather than confusing it with a longer repayment period. If the offers have different terms, compare them separately and make the difference explicit; do not treat the smaller monthly payment as proof of a lower overall cost.',
       'Once you identify the most cost-effective pricing structure, you can separately test different term lengths in the Monthly Payment or Repayment calculators to find a monthly commitment that fits safely inside your household cash flow.',
     ],
     relatedCalculator: 'compare',
@@ -79,6 +83,7 @@ export const EDUCATIONAL_GUIDES = [
       'Contingent penalties apply only under specific actions—such as late payment charges, returned-payment fees, or early repayment and break fees on fixed-rate products. Reading the key facts sheet or loan estimate line by line prevents unpleasant surprises after signing.',
     ],
     relatedCalculator: 'mortgage',
+    sources: [{ label: 'CFPB: What a Loan Estimate includes', url: 'https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/' }, { label: 'CFPB: Review loan costs and penalties', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }],
   },
   {
     id: 'debt-to-income-guide',
@@ -95,10 +100,11 @@ export const EDUCATIONAL_GUIDES = [
     ],
     paragraphs: [
       'Lenders routinely use the debt-to-income (DTI) ratio as a first-pass filter for affordability. It compares total monthly debt obligations—housing payments, auto loans, student loans, minimum card repayments, and any proposed new loan—against gross (pre-tax) monthly income.',
-      'While some loan programs permit total DTI ratios of 40% to 45% or higher, borrowing right up to the underwriting ceiling leaves little flexibility because gross income excludes income taxes, retirement contributions, childcare, groceries, and emergency repairs.',
-      'Our Loan Affordability Calculator defaults to a conservative 36% total DTI ceiling and also displays an 80% cushion scenario so you can evaluate realistic take-home comfort alongside maximum capacity.',
+      'Debt-to-income limits and lender calculations vary by country, product, and underwriting rules; there is no single percentage that is safe or universally accepted. A lender’s approval threshold is not a personal spending target. Build a household budget using take-home income and essential expenses before deciding what repayment is manageable.',
+      'Use an affordability calculator as an estimate, not a lending decision. Test the result against realistic take-home income, irregular expenses, existing commitments, and a possible rise in variable interest rates.',
     ],
     relatedCalculator: 'affordability',
+    sources: [{ label: 'CFPB: Ability-to-repay rule overview', url: 'https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/' }, { label: 'MoneyHelper: Check what you can afford before borrowing', url: 'https://www.moneyhelper.org.uk/en/everyday-money/credit/apply-to-borrow-for-credit-card-or-loan' }],
   },
   {
     id: 'extra-payments-strategy',
