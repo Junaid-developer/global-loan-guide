@@ -5,8 +5,29 @@
 
 export function parseStrictNumber(raw) {
   if (raw === null || raw === undefined) return NaN;
-  const str = String(raw).trim().replace(/,/g, '');
-  if (str === '') return NaN;
+  let str = String(raw).trim().replace(/[\\s\\u00a0]/g, '');
+  if (!str) return NaN;
+
+  const hasComma = str.includes(',');
+  const hasDot = str.includes('.');
+  if (hasComma && hasDot) {
+    // The last separator is treated as the decimal separator.
+    const decimalSeparator = str.lastIndexOf(',') > str.lastIndexOf('.') ? ',' : '.';
+    const groupingSeparator = decimalSeparator === ',' ? '.' : ',';
+    str = str.split(groupingSeparator).join('');
+    if (decimalSeparator === ',') str = str.replace(',', '.');
+  } else if (hasComma) {
+    const groups = str.split(',');
+    const isThousandsGrouping = groups.length > 1 && groups.slice(1).every((part) => /^\\d{3}$/.test(part));
+    if (isThousandsGrouping) {
+      str = groups.join('');
+    } else if (groups.length === 2 && /^\\d{1,2}$/.test(groups[1])) {
+      str = groups[0] + '.' + groups[1];
+    } else {
+      return NaN;
+    }
+  }
+
   const num = Number(str);
   return Number.isFinite(num) ? num : NaN;
 }
