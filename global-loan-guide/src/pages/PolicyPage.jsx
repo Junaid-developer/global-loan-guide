@@ -89,7 +89,7 @@ const POLICY_DOCS = {
       },
       {
         heading: 'Prepared future advertising placement areas',
-        body: 'Selected layouts include quiet, clearly separated reserved areas intended for possible future display advertising (such as Google AdSense). We do not run fake advertisements and do not claim that any advertising network approval is guaranteed.',
+        body: 'No advertising placeholders or ad units are currently displayed. If display advertising (such as Google AdSense) is added in the future, it will be integrated only after the relevant account and site requirements are met. We do not claim that any advertising network approval is guaranteed.',
       },
       {
         heading: 'Future referral link standards',
