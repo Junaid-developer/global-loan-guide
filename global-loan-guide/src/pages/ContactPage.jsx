@@ -27,9 +27,12 @@ export function ContactPage({ onNavigate }) {
     if (Object.keys(nextErrors).length > 0) return;
 
     setSubmitting(true);
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), 15000);
     try {
       const response = await fetch(CONTACT_ENDPOINT, {
         method: 'POST',
+        signal: controller.signal,
         headers: {
           'Content-Type': 'application/json',
           Accept: 'application/json',
@@ -48,17 +51,20 @@ export function ContactPage({ onNavigate }) {
       });
 
       const data = await response.json();
-      if (String(data.success) !== 'true') {
+      if (!response.ok || String(data.success) !== 'true') {
         throw new Error(data.message || 'Your message could not be sent. Please try again.');
       }
       setSubmitted(true);
     } catch (error) {
       setSubmitError(
-        error instanceof Error
-          ? error.message
-          : 'A network error occurred. Please check your connection and try again.'
+        error?.name === 'AbortError'
+          ? 'The email service took too long to respond. Please check your internet connection and try again.'
+          : error instanceof Error
+            ? error.message
+            : 'A network error occurred. Please check your connection and try again.'
       );
     } finally {
+      window.clearTimeout(timeoutId);
       setSubmitting(false);
     }
   }
