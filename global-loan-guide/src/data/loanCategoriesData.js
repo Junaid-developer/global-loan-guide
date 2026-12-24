@@ -8,6 +8,7 @@ export const IMG_MARKETS = '/src/assets/images/guide_global_markets_179791935829
 export const LOAN_CATEGORIES = [
   {
     id: 'personal',
+    sources: [{ label: 'US CFPB: Personal loan basics and costs', url: 'https://www.consumerfinance.gov/consumer-tools/personal-loans/' }, { label: 'UK MoneyHelper: Personal loans', url: 'https://www.moneyhelper.org.uk/en/everyday-money/credit/personal-loans' }],
     path: '/personal-loans',
     title: 'Personal Loans',
     kicker: 'Unsecured & Fixed-Term',
@@ -50,6 +51,7 @@ export const LOAN_CATEGORIES = [
   },
   {
     id: 'business',
+    sources: [{ label: 'US Small Business Administration: Loans', url: 'https://www.sba.gov/funding-programs/loans' }],
     path: '/business-loans',
     title: 'Business Loans',
     kicker: 'Commercial & Working Capital',
@@ -92,6 +94,7 @@ export const LOAN_CATEGORIES = [
   },
   {
     id: 'mortgage',
+    sources: [{ label: 'US CFPB: Owning a home and mortgage resources', url: 'https://www.consumerfinance.gov/owning-a-home/' }, { label: 'UK MoneyHelper: Mortgages', url: 'https://www.moneyhelper.org.uk/en/homes/buying-a-home' }],
     path: '/mortgage-loans',
     title: 'Mortgage Loans',
     kicker: 'Secured Property Financing',
@@ -134,6 +137,7 @@ export const LOAN_CATEGORIES = [
   },
   {
     id: 'student',
+    sources: [{ label: 'US Federal Student Aid: Understand student loans', url: 'https://studentaid.gov/understand-aid/types/loans' }, { label: 'UK Student Loans Company: Repaying your student loan', url: 'https://www.gov.uk/repaying-your-student-loan' }],
     path: '/student-loans',
     title: 'Student Loans',
     kicker: 'Education & Repayment Rules',
