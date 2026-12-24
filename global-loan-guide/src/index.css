@@ -339,3 +339,40 @@
 @media (hover: none) {
   .hover-lift-3d:hover, .metric-tile-3d:hover { transform: none; }
 }
+
+
+/* Final brand-system pass: enforce the approved navy / cool-grey / orange palette */
+:root {
+  color-scheme: light;
+  --glg-navy: #143660;
+  --glg-deep: #002345;
+  --glg-grey: #DFE6EC;
+  --glg-white: #FFFFFF;
+  --glg-orange: #FF8300;
+}
+html, body { background: var(--glg-grey); color: var(--glg-deep); }
+.ambient-canvas {
+  background-color: var(--glg-grey);
+  background-image:
+    radial-gradient(ellipse 68% 48% at 18% 8%, rgba(20, 54, 96, .08), transparent 62%),
+    radial-gradient(ellipse 56% 44% at 88% 12%, rgba(255, 131, 0, .09), transparent 60%),
+    radial-gradient(ellipse 60% 42% at 52% 96%, rgba(0, 35, 69, .05), transparent 65%);
+}
+.card-surface, .card-elevated, .glass-panel, .metric-tile-3d {
+  border-color: rgba(20, 54, 96, .14);
+  box-shadow: 0 8px 24px -16px rgba(0, 35, 69, .24), 0 1px 3px rgba(0, 35, 69, .06);
+}
+.glass-navy {
+  background:
+    radial-gradient(ellipse 90% 80% at 96% 8%, rgba(255, 131, 0, .16), transparent 55%),
+    linear-gradient(145deg, #143660 0%, #002345 100%);
+}
+.glass-teal {
+  background: linear-gradient(145deg, #FFFFFF 0%, #DFE6EC 100%);
+  border-color: rgba(20, 54, 96, .18);
+}
+.bar-3d-track { background: linear-gradient(180deg, #FFFFFF 0%, #DFE6EC 100%); }
+.bar-3d-navy { background: linear-gradient(180deg, #1E4A70 0%, #143660 55%, #002345 100%); }
+.bar-3d-teal { background: linear-gradient(180deg, #1E4A70 0%, #143660 55%, #002345 100%); }
+.bar-3d-gold { background: linear-gradient(180deg, #FFB15C 0%, #FF8300 55%, #D96E00 100%); }
+a:hover, button:hover { text-decoration-color: #FF8300; }
