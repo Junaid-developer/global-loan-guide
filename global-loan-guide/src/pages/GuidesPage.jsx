@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { EDUCATIONAL_GUIDES } from '../data/guidesData';
 import { DisclaimerBanner } from '../components/DisclaimerBanner';
@@ -6,9 +6,13 @@ import { AdSenseSlot } from '../components/AdSenseSlot';
 
 const CATEGORIES = ['All', ...Array.from(new Set(EDUCATIONAL_GUIDES.map((g) => g.category)))];
 
-export function GuidesPage({ onNavigate, onOpenCalculator }) {
+export function GuidesPage({ onNavigate, onOpenCalculator, initialGuideId }) {
   const [selectedCategory, setSelectedCategory] = useState('All');
-  const [activeGuideId, setActiveGuideId] = useState(EDUCATIONAL_GUIDES[0].id);
+  const [activeGuideId, setActiveGuideId] = useState(initialGuideId || EDUCATIONAL_GUIDES[0].id);
+
+  useEffect(() => {
+    setActiveGuideId(initialGuideId || EDUCATIONAL_GUIDES[0].id);
+  }, [initialGuideId]);
 
   const filtered =
     selectedCategory === 'All'
@@ -23,10 +27,10 @@ export function GuidesPage({ onNavigate, onOpenCalculator }) {
       <div className="max-w-3xl space-y-3">
         <p className="text-xs font-semibold tracking-wider text-[#236F68]">Financial Literacy Library</p>
         <h1 className="font-serif-display text-4xl sm:text-5xl font-semibold text-[#102D35] leading-tight">
-          Educational Borrowing Guides
+          {initialGuideId ? activeGuide.title : 'Educational Borrowing Guides'}
         </h1>
         <p className="text-base leading-relaxed text-[#4C6268]">
-          Clear, jargon-free articles explaining amortization math, effective interest rates, upfront fee structures, and practical steps for evaluating credit offers worldwide.
+          {initialGuideId ? activeGuide.summary : 'Clear, jargon-free articles explaining amortization math, effective interest rates, upfront fee structures, and practical steps for evaluating credit offers worldwide.'}
         </p>
       </div>
 
@@ -66,7 +70,10 @@ export function GuidesPage({ onNavigate, onOpenCalculator }) {
               <button
                 key={guide.id}
                 type="button"
-                onClick={() => setActiveGuideId(guide.id)}
+                onClick={() => {
+                  setActiveGuideId(guide.id);
+                  onNavigate(`/guides/${guide.id}`, { scrollTop: false });
+                }}
                 className={`w-full text-left rounded-lg p-5 border transition-colors cursor-pointer ${
                   isSelected
                     ? 'bg-white border-[#102D35] shadow-sm'
@@ -79,7 +86,7 @@ export function GuidesPage({ onNavigate, onOpenCalculator }) {
                   <span>{guide.readTime}</span>
                 </div>
                 <h2 className="font-serif-display text-lg font-semibold text-[#102D35] leading-snug">
-                  {guide.title}
+                  <a href={`/guides/${guide.id}`} onClick={(event) => { event.preventDefault(); setActiveGuideId(guide.id); onNavigate(`/guides/${guide.id}`, { scrollTop: false }); }} className="hover:underline underline-offset-4">{guide.title}</a>
                 </h2>
                 <p className="mt-2 text-xs text-[#4C6268] leading-relaxed">{guide.summary}</p>
               </button>
