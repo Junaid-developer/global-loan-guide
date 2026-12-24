@@ -6,6 +6,8 @@
 export const COUNTRY_GUIDES = [
   {
     code: 'US',
+    sourceLabel: 'CFPB: mortgage APR explained',
+    sourceUrl: 'https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-interest-rate-and-an-apr-en-135/',
     name: 'United States',
     currency: 'USD ($)',
     currencyCode: 'USD',
@@ -21,6 +23,8 @@ export const COUNTRY_GUIDES = [
   },
   {
     code: 'GB',
+    sourceLabel: 'FCA Handbook: representative APR',
+    sourceUrl: 'https://handbook.fca.org.uk/glossary/G3354',
     name: 'United Kingdom',
     currency: 'GBP (£)',
     currencyCode: 'GBP',
@@ -36,6 +40,8 @@ export const COUNTRY_GUIDES = [
   },
   {
     code: 'CA',
+    sourceLabel: 'FCAC: choosing a mortgage',
+    sourceUrl: 'https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html',
     name: 'Canada',
     currency: 'CAD (C$)',
     currencyCode: 'CAD',
@@ -51,6 +57,8 @@ export const COUNTRY_GUIDES = [
   },
   {
     code: 'AU',
+    sourceLabel: 'Moneysmart: choosing a home loan',
+    sourceUrl: 'https://moneysmart.gov.au/home-loans/choosing-a-home-loan',
     name: 'Australia',
     currency: 'AUD (A$)',
     currencyCode: 'AUD',
@@ -66,6 +74,8 @@ export const COUNTRY_GUIDES = [
   },
   {
     code: 'NZ',
+    sourceLabel: 'Commerce Commission: lender disclosure guidance',
+    sourceUrl: 'https://www.comcom.govt.nz/assets/pdf_file/0016/62008/Disclosure-for-lenders-Guidelines-April-2022.PDF',
     name: 'New Zealand',
     currency: 'NZD (NZ$)',
     currencyCode: 'NZD',
@@ -81,6 +91,8 @@ export const COUNTRY_GUIDES = [
   },
   {
     code: 'SG',
+    sourceLabel: 'MAS: Total Debt Servicing Ratio',
+    sourceUrl: 'https://www.mas.gov.sg/regulation/explainers/tdsr-for-property-loans',
     name: 'Singapore',
     currency: 'SGD (S$)',
     currencyCode: 'SGD',
@@ -96,6 +108,8 @@ export const COUNTRY_GUIDES = [
   },
   {
     code: 'IE',
+    sourceLabel: 'Central Bank: mortgage measures FAQ',
+    sourceUrl: 'https://www.centralbank.ie/financial-system/financial-stability/macro-prudential-policy/mortgage-measures/mortgage-measures---faq',
     name: 'Ireland',
     currency: 'EUR (€)',
     currencyCode: 'EUR',
