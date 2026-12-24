@@ -42,8 +42,8 @@ const POLICY_DOCS = {
         body: 'We do not request, store, or process bank login credentials, account numbers, payment card details, government identity documents, tax identification numbers, or credit bureau scores.',
       },
       {
-        heading: 'Local preferences and future advertising',
-        body: 'If Google AdSense or another advertising provider is enabled, that provider may use cookies or similar technologies to serve, measure, and personalize ads, subject to its own policies and applicable law. Third-party vendors, including Google, may use data from visits to this and other websites to provide advertising. Visitors can review Google\'s advertising and privacy controls at https://policies.google.com/technologies/ads and https://myadcenter.google.com/. Where required by law, appropriate consent choices will be presented before relevant advertising technologies are used. This policy must be reviewed again whenever advertising, analytics, or consent-management services are actually added.',
+        heading: 'Analytics and advertising technologies',
+        body: 'We use Google Analytics 4 to understand aggregate website usage, including page views, interactions, device and browser information, approximate location, and traffic sources. Google Analytics may use cookies or similar identifiers to measure visits. We do not intentionally send loan amounts, rates, incomes, debt figures, or other calculator inputs to Google Analytics. Google AdSense or other advertising providers may also use cookies or similar technologies to serve, measure, and personalize ads, subject to their own policies and applicable law. Visitors can review Google\'s advertising and privacy controls at https://policies.google.com/technologies/ads and https://myadcenter.google.com/. Where required by law, appropriate consent choices will be presented before relevant advertising technologies are used.',
       },
       {
         heading: 'External links',
