@@ -33,9 +33,9 @@ export const COUNTRY_GUIDES = [
     regulatorUrl: 'https://www.fca.org.uk/',
     mortgageStructure: '2-, 3-, or 5-year fixed introductory periods are common before resetting to a standard variable rate.',
     keyNotes: [
-      'Advertised "Representative APR" must apply to at least 51% of accepted applicants—individual quotes may differ.',
+      'For a credit promotion, the representative APR must be one the firm reasonably expects to apply to at least 51% of the credit agreements entered into as a result of that promotion. An individual offer may differ.',
       'Fixed-rate mortgages typically enforce Early Repayment Charges (ERCs) during the fixed window, often with a 10% annual allowance.',
-      'Check regulated consumer credit disclosures (Standard European Consumer Credit Information format or FCA rules).',
+      'Review the pre-contract credit information and APR disclosures required under current FCA consumer-credit rules.',
     ],
   },
   {
@@ -50,7 +50,7 @@ export const COUNTRY_GUIDES = [
     regulatorUrl: 'https://www.canada.ca/en/financial-consumer-agency.html',
     mortgageStructure: 'Amortization commonly spans 25–30 years, paired with shorter renewable 1- to 5-year terms.',
     keyNotes: [
-      'Historically, fixed-rate Canadian mortgages compound semi-annually by law rather than monthly—verify lender compounding conventions.',
+      'Canadian mortgage contracts can use different payment and compounding conventions. Check the lender’s stated compounding basis and compare the effective cost on a consistent basis.',
       'Mortgage default insurance is generally required when down payment is under 20% of purchase price.',
       'Borrowers face federal mortgage qualifying stress tests at benchmark or contract-plus-buffer rates.',
     ],
@@ -64,10 +64,10 @@ export const COUNTRY_GUIDES = [
     currencyCode: 'AUD',
     disclosureMetric: 'Comparison Rate (National Credit Code)',
     regulator: 'Australian Securities & Investments Commission (ASIC)',
-    regulatorUrl: 'https://moneysmart.gov.au/',
+    regulatorUrl: 'https://asic.gov.au/',
     mortgageStructure: 'Predominantly variable-rate loans with optional offset accounts, or split fixed/variable terms.',
     keyNotes: [
-      'Advertised Comparison Rates are calculated on standardized benchmark assumptions (e.g., A$150,000 over 25 years for home loans).',
+      'A comparison rate combines the interest rate with certain fees and charges using a prescribed example; it is a comparison aid, not a personalized quote. Check the assumptions and exclusions.',
       'Lenders Mortgage Insurance (LMI) commonly applies when borrowing above 80% Loan-to-Value Ratio (LVR).',
       'Verify fees outside standard comparison calculations, such as stamp duty and legal transfer costs.',
     ],
@@ -102,7 +102,7 @@ export const COUNTRY_GUIDES = [
     mortgageStructure: 'Floating packages tied to SORA benchmarks or short 2- to 5-year fixed packages.',
     keyNotes: [
       'Personal loans frequently advertise "flat interest rates" alongside the much higher Effective Interest Rate (EIR)—always compare EIR.',
-      'Property financing is governed by Total Debt Servicing Ratio (TDSR) and Loan-to-Value limits set by MAS.',
+      'Property financing is subject to MAS rules including Total Debt Servicing Ratio (TDSR) and Loan-to-Value limits. The applicable limits can depend on the loan and borrower circumstances.',
       'Confirm lock-in period clauses and clawback rules for legal or valuation subsidies.',
     ],
   },
