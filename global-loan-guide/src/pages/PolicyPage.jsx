@@ -43,7 +43,7 @@ const POLICY_DOCS = {
       },
       {
         heading: 'Local preferences and future advertising',
-        body: 'Display preferences (such as your chosen currency formatting symbol) operate strictly within your session. If optional third-party display advertising (such as Google AdSense) is enabled in a future deployment, this policy will be updated with clear cookie and consent controls prior to launch.',
+        body: 'If Google AdSense or another advertising provider is enabled, that provider may use cookies or similar technologies to serve, measure, and personalize ads, subject to its own policies and applicable law. Third-party vendors, including Google, may use data from visits to this and other websites to provide advertising. Visitors can review Google\'s advertising and privacy controls at https://policies.google.com/technologies/ads and https://myadcenter.google.com/. Where required by law, appropriate consent choices will be presented before relevant advertising technologies are used. This policy must be reviewed again whenever advertising, analytics, or consent-management services are actually added.',
       },
       {
         heading: 'External links',
@@ -85,7 +85,7 @@ const POLICY_DOCS = {
     sections: [
       {
         heading: 'Current status: zero active ads or affiliate links',
-        body: 'At present, Global Loan Guide displays no paid advertisements and contains no active affiliate referral links. Outbound links on the Country Guides page point exclusively to public, non-commercial government regulators.',
+        body: 'At the time of this policy review, Global Loan Guide displays no paid advertisements and contains no active affiliate referral links. Outbound links on the Country Guides page point to public financial regulators and consumer-information sources. This statement must be updated if the site begins displaying ads or using compensated links.',
       },
       {
         heading: 'Prepared future advertising placement areas',
