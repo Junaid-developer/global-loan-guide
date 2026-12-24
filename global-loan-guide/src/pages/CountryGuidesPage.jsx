@@ -49,15 +49,26 @@ export function CountryGuidesPage({ onCurrencyChange, onOpenCalculator, onNaviga
             </div>
 
             <div className="pt-4 border-t border-[#EAE8E0] flex flex-wrap items-center justify-between gap-3">
-              <a
-                href={country.regulatorUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#102D35] hover:text-[#236F68] underline underline-offset-4"
-              >
-                <span>{country.regulator}</span>
-                <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-              </a>
+              <div className="flex flex-col gap-2">
+                <a
+                  href={country.regulatorUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#102D35] hover:text-[#236F68] underline underline-offset-4"
+                >
+                  <span>{country.regulator} homepage</span>
+                  <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                </a>
+                <a
+                  href={country.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-medium text-[#236F68] hover:text-[#102D35] underline underline-offset-4"
+                >
+                  <span>{country.sourceLabel}</span>
+                  <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                </a>
+              </div>
 
               <button
                 type="button"
