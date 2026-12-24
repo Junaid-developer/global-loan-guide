@@ -68,6 +68,8 @@ export function Hero3DStage({ currency = 'USD' }) {
           <img
             src={HERO_3D_SCULPTURE}
             alt="Abstract 3D architectural sculpture of frosted glass prisms, deep navy slate blocks, teal planes, and brushed gold rings"
+            fetchPriority="high"
+            decoding="async"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover scale-[1.03]"
           />
