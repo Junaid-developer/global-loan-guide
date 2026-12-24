@@ -19,7 +19,6 @@ export const EDUCATIONAL_GUIDES = [
       'Mathematically, the standard payment formula is M = P × [r(1 + r)^n] ÷ [(1 + r)^n − 1], where P is principal, r is the monthly interest rate as a decimal, and n is the total number of monthly payments. When r equals zero, M simplifies cleanly to P ÷ n.',
     ],
     relatedCalculator: 'repayment',
-    sources: [{ label: 'CFPB: Principal, interest and amortization', url: 'https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/' }, { label: 'CFPB: Check prepayment penalties in loan documents', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }],
     sources: [{ label: 'CFPB: How mortgage payments reduce principal', url: 'https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/' }, { label: 'CFPB: How monthly mortgage payments are calculated', url: 'https://www.consumerfinance.gov/ask-cfpb/how-do-mortgage-lenders-calculate-monthly-payments-en-1965/' }],
   },
   {
@@ -41,7 +40,6 @@ export const EDUCATIONAL_GUIDES = [
       'Even standardized metrics carry assumptions. Most assume you retain the loan for its full scheduled maturity. If you plan to repay or refinance in 3 years, compare total cash outlay over 3 years—including upfront fees—and calculate the fee breakeven month inside our Compare Two Loan Offers calculator.',
     ],
     relatedCalculator: 'compare',
-    sources: [{ label: 'CFPB: Review and compare Loan Estimates', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }, { label: 'MoneyHelper: Personal loan terms and total cost', url: 'https://www.moneyhelper.org.uk/en/everyday-money/credit/personal-loans' }],
     sources: [{ label: 'CFPB: APR and mortgage key terms', url: 'https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/' }, { label: 'MoneyHelper: Understanding borrowing costs and APR', url: 'https://www.moneyhelper.org.uk/en/everyday-money/credit/managing-credit-well' }],
   },
   {
@@ -63,6 +61,7 @@ export const EDUCATIONAL_GUIDES = [
       'Once you identify the most cost-effective pricing structure, you can separately test different term lengths in the Monthly Payment or Repayment calculators to find a monthly commitment that fits safely inside your household cash flow.',
     ],
     relatedCalculator: 'compare',
+    sources: [{ label: 'CFPB: Review and compare Loan Estimates', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }, { label: 'MoneyHelper: Understanding borrowing costs and APR', url: 'https://www.moneyhelper.org.uk/en/everyday-money/credit/managing-credit-well' }],
   },
   {
     id: 'hidden-fees-checklist',
@@ -125,5 +124,6 @@ export const EDUCATIONAL_GUIDES = [
       'Use the Loan Repayment Calculator on this site to test adding a modest extra monthly sum and review the exact number of months and cumulative interest saved.',
     ],
     relatedCalculator: 'repayment',
+    sources: [{ label: 'CFPB: Understand mortgage prepayment and loan terms', url: 'https://www.consumerfinance.gov/owning-a-home/loan-options/' }, { label: 'CFPB: Review loan terms and prepayment information', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }],
   },
 ];
