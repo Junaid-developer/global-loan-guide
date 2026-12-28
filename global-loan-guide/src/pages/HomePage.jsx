@@ -271,10 +271,10 @@ export function HomePage({ currency, onCurrencyChange, onNavigate, onOpenCalcula
                 </p>
                 <div className="mt-5 pt-4 border-t border-[#EAE8E0]">
                   <a
-                    href="/guides"
+                    href={`/guides/${guide.id}`}
                     onClick={(e) => {
                       e.preventDefault();
-                      onNavigate('/guides');
+                      onNavigate(`/guides/${guide.id}`);
                     }}
                     className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#236F68] hover:text-[#102D35]"
                   >
