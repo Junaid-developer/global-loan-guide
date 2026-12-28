@@ -170,4 +170,28 @@ export const EDUCATIONAL_GUIDES = [
     relatedCalculator: 'repayment',
     sources: [{ label: 'CFPB: Explore loan options and mortgage terms', url: 'https://www.consumerfinance.gov/owning-a-home/loan-options/' }, { label: 'MoneyHelper: Mortgage interest rates and types', url: 'https://www.moneyhelper.org.uk/en/homes/buying-a-home/mortgage-interest-rates' }],
   },
+  {
+    id: 'loan-repayment-schedule-explained',
+    title: 'How Loan Repayment Schedules Work',
+    category: 'Repayment Strategy',
+    readTime: '7 min read',
+    published: 'Updated Dec 2026',
+    summary:
+      'Understand how each installment is split between principal and interest, how the outstanding balance changes, and what to review in a lender repayment schedule.',
+    takeaways: [
+      'A repayment schedule shows each payment date, the amount due, interest charged, principal repaid, and remaining balance.',
+      'For a standard amortizing loan, the interest portion usually falls over time as the outstanding principal declines.',
+      'The schedule is an estimate until you account for the contract’s fees, payment dates, rate changes, and rounding rules.',
+    ],
+    paragraphs: [
+      'A loan repayment schedule, sometimes called an amortization schedule, breaks a loan into a series of planned installments. For each period it typically lists the opening balance, scheduled payment, interest charged, amount applied to principal, and closing balance. It helps borrowers see not only the amount due each month but also how quickly the debt is expected to decline.',
+      'For a standard monthly amortizing loan, the interest portion is commonly calculated using the outstanding principal and the applicable periodic interest rate. The rest of the scheduled payment reduces principal. As the balance falls, the interest charged in later periods generally falls too, so a larger share of a level payment goes toward principal. This pattern can differ for interest-only, variable-rate, daily-interest, balloon, or other non-standard loan structures.',
+      'Here is an illustrative example: borrow 12,000 at a fixed 6% nominal annual rate and repay it in 36 equal monthly installments. Assuming the rate is divided into a monthly rate of 0.5%, payments are made monthly in arrears, and there are no fees, the scheduled payment is approximately 365.06. In the first month, about 60.00 covers interest and about 305.06 reduces principal, leaving an estimated balance of 11,694.94. In the second month, interest is approximately 58.47 and principal repayment is approximately 306.59. The exact final installment may vary slightly because lenders round amounts and apply their own payment-date conventions.',
+      'A schedule is useful for checking the total cost and planning ahead. Review the number of installments, due dates, payment amount, total interest over the term, and any final balloon or residual amount. Confirm whether fees are included in the quoted payment or charged separately. If the rate is variable, ask whether the lender will issue a revised schedule after each rate change and how the payment or maturity date will be adjusted.',
+      'If you make an extra payment, check how it appears in the schedule. It should be clear whether the additional amount reduces principal, advances a future installment, reduces the regular payment, or shortens the remaining term. Also check for limits or early repayment charges. A payment schedule may need to be recalculated after an overpayment, missed installment, rate change, fee, or payment-date adjustment.',
+      'Use a repayment calculator to create an initial estimate, then compare it with the lender’s official schedule and loan agreement before signing. Differences can arise from daily rather than monthly interest, actual calendar days, payment timing, fees added to the balance, introductory rates, rounding, or other contractual details. Treat the calculator as an educational planning tool, not a substitute for the lender’s binding disclosure.',
+    ],
+    relatedCalculator: 'repayment',
+    sources: [{ label: 'CFPB: Review loan estimates and repayment terms', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }, { label: 'MoneyHelper: Understanding mortgage repayments', url: 'https://www.moneyhelper.org.uk/en/homes/buying-a-home/mortgage-interest-rates' }],
+  },
 ];
