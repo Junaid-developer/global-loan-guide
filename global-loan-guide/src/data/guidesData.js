@@ -194,4 +194,28 @@ export const EDUCATIONAL_GUIDES = [
     relatedCalculator: 'repayment',
     sources: [{ label: 'CFPB: Review loan estimates and repayment terms', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }, { label: 'MoneyHelper: Understanding mortgage repayments', url: 'https://www.moneyhelper.org.uk/en/homes/buying-a-home/mortgage-interest-rates' }],
   },
+  {
+    id: 'loan-refinancing-break-even',
+    title: 'When Does Loan Refinancing Make Financial Sense?',
+    category: 'Loan Management',
+    readTime: '7 min read',
+    published: 'Updated Dec 2026',
+    summary:
+      'Learn how to compare a replacement loan with your current agreement, calculate a simple break-even point, and account for fees and a changed repayment term.',
+    takeaways: [
+      'A lower advertised interest rate does not automatically mean refinancing will reduce your total cost.',
+      'A simple break-even estimate divides upfront refinancing costs by the monthly savings.',
+      'Compare the remaining cost of your current loan with the full cost of the replacement loan over the period you expect to keep it.',
+    ],
+    paragraphs: [
+      'Refinancing means replacing an existing loan with a new agreement, often to obtain a different interest rate, payment, term, or set of features. It can reduce the required monthly payment or borrowing cost, but the new agreement may include application, valuation, legal, discharge, origination, or other fees. Some existing loans also charge for early repayment. Compare the complete costs and contract terms rather than deciding from the headline rate alone.',
+      'A quick first check is the break-even period. Divide the upfront costs of refinancing by the expected monthly payment reduction. For example, if refinancing costs 3,000 in the same currency and the new payment is 100 lower each month, the simple break-even estimate is 30 months (3,000 ÷ 100). If you expect to keep the replacement loan for less than 30 months, the payment savings alone would not recover those upfront costs. This is only a screening calculation: it does not account for differences in principal, loan term, taxes, changing rates, or the timing of fees.',
+      'A lower monthly payment can be misleading if the replacement loan extends the repayment period. You might pay less each month but remain in debt for longer and pay more interest over the full life of the loan. To make a fair comparison, check the outstanding balance and remaining term on the current loan, then compare them with the new loan amount and term. Where possible, compare total remaining payments and fees over the same expected holding period, not just the monthly installment.',
+      'Also check whether the new rate is fixed or variable, whether an introductory discount expires, and whether the new agreement changes security, collateral, insurance, or borrower obligations. For a variable-rate replacement, test a higher-rate scenario. For a fixed-rate loan, review any early repayment or break charges that may apply if you later sell, refinance, or make large extra payments.',
+      'Before proceeding, request written payoff information from the current lender and a full fee schedule and repayment illustration from the prospective lender. Confirm whether fees are paid upfront, deducted from the proceeds, or added to the new balance. If fees are added to the balance, they may themselves accrue interest. Check that the new loan amount is sufficient to clear the old balance without creating an unexpected shortfall.',
+      'Refinancing is more likely to be worthwhile when the expected savings over the period you will keep the loan exceed all switching costs, and the new term and risks fit your plans. A calculator can help estimate payments and compare offers, but actual payoff figures, fees, rate conditions, and legal requirements depend on the contract and jurisdiction. Treat this guide as general education and review the written terms before making a decision.',
+    ],
+    relatedCalculator: 'compare',
+    sources: [{ label: 'CFPB: Explore loan options and compare mortgage offers', url: 'https://www.consumerfinance.gov/owning-a-home/loan-options/' }, { label: 'CFPB: Review loan estimates and closing costs', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }],
+  },
 ];
