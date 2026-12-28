@@ -163,6 +163,34 @@ export function GuidesPage({ onNavigate, onOpenCalculator, initialGuideId }) {
               View our editorial standards
             </a>
           </div>
+
+          <section className="pt-5 border-t border-[#EAE8E0] space-y-3" aria-labelledby="related-guides-heading">
+            <h3 id="related-guides-heading" className="text-sm font-semibold text-[#102D35]">
+              Related articles
+            </h3>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {EDUCATIONAL_GUIDES
+                .filter((guide) => guide.id !== activeGuide.id)
+                .sort((a, b) => Number(b.category === activeGuide.category) - Number(a.category === activeGuide.category))
+                .slice(0, 3)
+                .map((guide) => (
+                  <li key={guide.id} className="rounded-lg border border-[#DFDCD0] bg-[#FAF9F5] p-3">
+                    <a
+                      href={`/guides/${guide.id}`}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        setActiveGuideId(guide.id);
+                        onNavigate(`/guides/${guide.id}`);
+                      }}
+                      className="text-sm font-semibold text-[#143660] underline underline-offset-4 hover:text-[#236F68]"
+                    >
+                      {guide.title}
+                    </a>
+                    <p className="mt-1 text-xs text-[#667A80]">{guide.category} · {guide.readTime}</p>
+                  </li>
+                ))}
+            </ul>
+          </section>
         </article>
       </div>
 
