@@ -218,4 +218,28 @@ export const EDUCATIONAL_GUIDES = [
     relatedCalculator: 'compare',
     sources: [{ label: 'CFPB: Explore loan options and compare mortgage offers', url: 'https://www.consumerfinance.gov/owning-a-home/loan-options/' }, { label: 'CFPB: Review loan estimates and closing costs', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }],
   },
+  {
+    id: 'secured-vs-unsecured-loans',
+    title: 'Secured vs. Unsecured Loans: Key Differences',
+    category: 'Loan Types',
+    readTime: '7 min read',
+    published: 'Updated Dec 2026',
+    summary:
+      'Understand how collateral changes loan pricing, eligibility, and risk—and what borrowers should check before pledging an asset.',
+    takeaways: [
+      'A secured loan is backed by collateral; an unsecured loan generally relies on the borrower’s creditworthiness and ability to repay.',
+      'Collateral may help a borrower qualify or obtain different pricing, but it does not make borrowing risk-free or guarantee approval.',
+      'If a secured loan is not repaid, the lender may have legal rights to repossess or sell the pledged asset, subject to local law and contract terms.',
+    ],
+    paragraphs: [
+      'The main difference between secured and unsecured borrowing is whether the lender has a legal claim over an asset as collateral. A secured loan may be backed by a home, vehicle, savings balance, or another eligible asset. An unsecured loan is not backed by a specific pledged asset and is commonly assessed using factors such as income, credit history, existing debts, and affordability. Exact definitions, lender rights, and consumer protections vary by product and jurisdiction.',
+      'Because collateral can give a lender an additional way to recover money if the borrower defaults, a secured loan may have different eligibility requirements, interest rates, loan limits, or repayment periods from an unsecured alternative. These outcomes are not guaranteed. The lender still assesses the borrower and the value and condition of the collateral, and the total cost may include valuation, registration, insurance, or other fees.',
+      'For an illustrative comparison, imagine borrowing 10,000 in the same currency over three years. A secured offer at 8% nominal annual interest would have a monthly payment of about 313.38 before fees. An unsecured offer at 11% would be about 327.37 before fees. The secured offer appears to have a lower scheduled payment, but a fair comparison must include all charges and the value of the asset being put at risk. These figures are examples only, not market quotes or a promise that secured borrowing will be cheaper.',
+      'The most important risk of a secured loan is the collateral itself. If payments are missed and the borrower defaults, the lender may be able to repossess or sell the pledged asset under the agreement and applicable law. Losing a vehicle or home can have consequences beyond the unpaid balance. Ask what events count as default, what notice and cure rights apply, how the asset is valued, and whether the borrower could remain liable for a shortfall after sale.',
+      'Unsecured borrowing avoids pledging a specific asset, but it is not consequence-free. Missed payments can lead to late fees, collection activity, credit-file damage, or legal action depending on the agreement and local law. Unsecured loans may also have higher rates, lower limits, or stricter eligibility criteria. Do not assume that the absence of collateral means the lender has no legal remedies.',
+      'Before choosing, compare the annualized borrowing cost, all upfront and ongoing fees, repayment amount, term, total amount payable, late-payment rules, and early repayment conditions. For secured borrowing, also assess whether the asset is essential, whether its value could change, and whether you could comfortably repay if your circumstances deteriorate. Choose based on total cost and risk—not simply the lowest advertised rate.',
+    ],
+    relatedCalculator: 'compare',
+    sources: [{ label: 'CFPB: What is a secured loan?', url: 'https://www.consumerfinance.gov/ask-cfpb/what-is-a-secured-loan-en-ყ/' }, { label: 'MoneyHelper: Loans and borrowing', url: 'https://www.moneyhelper.org.uk/en/everyday-money/credit' }],
+  },
 ];
