@@ -146,4 +146,28 @@ export const EDUCATIONAL_GUIDES = [
     relatedCalculator: 'repayment',
     sources: [{ label: 'CFPB: Understand mortgage prepayment and loan terms', url: 'https://www.consumerfinance.gov/owning-a-home/loan-options/' }, { label: 'CFPB: Review loan terms and prepayment information', url: 'https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/' }],
   },
+  {
+    id: 'fixed-vs-variable-rates',
+    title: 'Fixed vs. Variable Interest Rates: Risks and Trade-offs',
+    category: 'Interest Rates',
+    readTime: '7 min read',
+    published: 'Updated Dec 2026',
+    summary:
+      'Compare payment certainty with the possibility of rate changes, and learn what to check before choosing a fixed or variable-rate loan.',
+    takeaways: [
+      'A fixed rate provides a defined rate for an agreed period, while a variable rate can change under the loan contract.',
+      'A lower starting variable rate is not a guarantee of lower total borrowing cost.',
+      'Check rate-change rules, caps, fees, fixed-rate break costs, and whether payments or loan terms can change.',
+    ],
+    paragraphs: [
+      'A fixed interest rate stays unchanged for a specified period or, on some products, for the entire loan term. This can make scheduled payments more predictable and simplify budgeting. A variable interest rate can move up or down according to the lender’s pricing rules, a reference rate, or other contract terms. When the rate changes, the amount of interest charged may change; the lender may adjust the required payment, the remaining term, or both, depending on the product.',
+      'Consider an illustrative 15,000 loan with a five-year repayment period. A fixed-rate offer at 7% has a scheduled monthly principal-and-interest payment of about 297.02, assuming monthly payments and no fees. A variable-rate offer starting at 6.5% would initially be about 293.48 on the same assumptions. The variable offer starts with a slightly lower payment, but that figure is not a five-year forecast: if its rate rises, later payments or the repayment period may change. The fixed offer provides more payment certainty during its fixed period, but may have a higher starting rate or restrictions on early repayment.',
+      'The main trade-off is certainty versus exposure to rate movements. A fixed rate can help borrowers plan around a stable payment, but they may not benefit if market rates fall. Some fixed-rate contracts also limit extra repayments or charge a break cost when the borrower repays or refinances early. A variable rate may provide more flexibility and could become cheaper if rates fall, but a rate increase can raise the cost of borrowing and put pressure on the household budget.',
+      'Before comparing offers, read how and when the lender can change a variable rate, whether changes are linked to a published benchmark, and how much notice is provided. For fixed-rate products, confirm when the fixed period ends, what rate applies afterward, and whether a break fee or overpayment limit applies. Also compare application charges, ongoing fees, introductory discounts, and the total amount repayable under the lender’s disclosed assumptions.',
+      'Test affordability at more than the initial rate. For a variable-rate loan, calculate whether the payment would remain manageable after a meaningful increase, and consider what would happen if income fell at the same time. For a fixed-rate loan, plan for the possibility that the rate will reset when the fixed period expires. A calculator can illustrate scenarios, but it cannot predict future rates or replace the contract and lender disclosures.',
+      'There is no universally better rate type. The relevant choice depends on the contract, the borrower’s ability to absorb payment changes, plans to sell or refinance, and the value placed on payment certainty. Compare like-for-like loan amounts and terms, review the full fee schedule, and avoid choosing solely because one advertised starting rate is lower.',
+    ],
+    relatedCalculator: 'repayment',
+    sources: [{ label: 'CFPB: Explore loan options and mortgage terms', url: 'https://www.consumerfinance.gov/owning-a-home/loan-options/' }, { label: 'MoneyHelper: Mortgage interest rates and types', url: 'https://www.moneyhelper.org.uk/en/homes/buying-a-home/mortgage-interest-rates' }],
+  },
 ];
