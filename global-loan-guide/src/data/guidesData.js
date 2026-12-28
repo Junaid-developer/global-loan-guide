@@ -3,7 +3,7 @@ export const EDUCATIONAL_GUIDES = [
     id: 'amortization-explained',
     title: 'How Standard Loan Amortization Works (With Formulas)',
     category: 'Fundamentals',
-    readTime: '6 min read',
+    readTime: '8 min read',
     published: 'Updated Dec 2026',
     summary:
       'A clear walkthrough of how fixed monthly payments split between interest and principal over time—and why early years carry most of the interest cost.',
@@ -17,6 +17,10 @@ export const EDUCATIONAL_GUIDES = [
       'At the start of the term, your remaining balance is at its peak, so the interest share of your first payment is also at its peak. For example, on a 200,000 loan at 6.0% annual interest over 30 years, the scheduled monthly payment is 1,199.10. In month one, 1,000.00 covers interest (200,000 × 0.005) and only 199.10 reduces principal.',
       'By month two, the balance has dropped to 199,800.90, so interest dips slightly to 999.00 while principal repayment nudges up to 200.10. That gradual shift compounds in your favor throughout the second half of the schedule.',
       'Mathematically, the standard payment formula is M = P × [r(1 + r)^n] ÷ [(1 + r)^n − 1], where P is principal, r is the monthly interest rate as a decimal, and n is the total number of monthly payments. When r equals zero, M simplifies cleanly to P ÷ n.',
+      'The same example also shows why the loan term matters. A payment of about 1,199.10 over 360 months means total scheduled payments of about 431,676.38. Subtracting the original 200,000 principal leaves approximately 231,676.38 in interest over the full term. These figures exclude taxes, insurance, lender fees, and any optional charges, so they are not the complete cost of owning a property or taking out a loan.',
+      'An amortization schedule lists this calculation for every payment period. Useful columns include the opening balance, scheduled payment, interest charged, principal repaid, and closing balance. To check a row, multiply the opening balance by the periodic rate to estimate that period’s interest; subtract that interest from the payment to find the principal portion. The closing balance should equal the opening balance minus principal repaid, subject to rounding.',
+      'A longer term usually lowers the required monthly payment because repayment is spread over more months, but it generally increases total interest when the rate and principal are unchanged. A shorter term usually does the opposite: higher required payments but less time for interest to accrue. Compare both the monthly commitment and total repayment before choosing a term.',
+      'This formula assumes a fixed rate, equal monthly payments, monthly interest periods, and no extra charges or missed payments. Real loan contracts may use daily interest, different payment frequencies, variable rates, fees, or rounding rules. Use the lender’s repayment schedule and contract as the authoritative figures, and treat an online calculator as an estimate.'
     ],
     relatedCalculator: 'repayment',
     sources: [{ label: 'CFPB: How mortgage payments reduce principal', url: 'https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/' }, { label: 'CFPB: How monthly mortgage payments are calculated', url: 'https://www.consumerfinance.gov/ask-cfpb/how-do-mortgage-lenders-calculate-monthly-payments-en-1965/' }],
